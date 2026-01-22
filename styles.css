@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(236, 234, 234);
+    display:flex;
+    justify-content:flex-start;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding:20px;
+}
+
+.main_container{
+    padding:10px;
+    border-radius: 10px;
+    width:100%;
+}
+
+.greeting{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.greeting h2{
+    font-size:2rem;
+    margin-bottom: 20px;
+    white-space: nowrap;
+}
+
+
+
+input#name{
+    border:none;
+    background-color: transparent;
+    margin-left: 5px;
+    font-weight: bold;
+    font-size:1.75rem;
+    color:rgb(102, 101, 101)
+}
+
+h2{
+    font-size:2rem;
+    margin-bottom: 20px;
+}
+
+
+h3{
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color:rgb(136, 136, 136)
+}
+
+
+h4{
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    color:rgb(136, 136, 136)    
+}
+
+
+input{
+    width:100%;
+    padding:20px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(203, 201, 201);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+input::placeholder{
+    color:rgb(156, 156, 156)
+}
+
+.pick_category{
+    display: flex;
+    gap:25px;
+    margin-bottom: 20px;
+}
+
+
+.pick_category label{
+    flex:1;
+    align-items: center;
+    background-color: white;
+    padding:20px 0;
+    border-radius: 10px;
+    text-align: center;
+    cursor:pointer;
+}
+
+.text{
+    font-size: 1.2rem;
+}
+#to_do_form input[type="submit"]{
+    background-color: rgb(233, 123, 142);
+    color:white;
+    font-size: 1.5rem;
+    font-weight: 900;
+ 
+}
+
+#to_do_form input[type="submit"]:hover{
+    background-color: rgb(227, 163, 173)
+ 
+}

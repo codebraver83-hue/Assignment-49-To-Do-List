@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--Main Container-->
+    <div class="main_container">
+
+        <!-- Start Greeting -->
+        <section class="greeting">
+            <h2> 
+                What's up, 
+                <input 
+                    type="text"
+                    id="name" 
+                    placeholder="Name Here">
+            </h2>
+        </section>
+        <!-- End Greeting-->
+     
+
+
+
+        <!-- Start Create To Do-->
+        <section class="create_a_todo">
+            <h3>CREATE A TO DO</h3>
+            <form id="to_do_form">
+                <h4> What's on your To Do?</h4>
+                <input 
+                    type="text" 
+                    id="to_do_item" 
+                    name="content" 
+                    placeholder="e.g. Get some milk" >
+
+                <h4> Pick a category</h4>
+                <div class="pick_category">
+                    <label class="business">
+                        <input type="radio" name="category" id="category_1" value="personal">
+                        <div class="text">Business</div>
+                    </label>
+                    <label class="personal">
+                        <input type="radio" name="category" id="category_2" value="personal">
+                        <div class="text">Personal</div>
+                    </label>
+                </div>
+                <input type="submit" value="Add To Do">
+            </form>
+        </section>
+        <!-- End Create To Do-->
+        
+
+
+
+        <!-- Start To do list-->
+        <section class="to_do_list">
+            <h3>TO DO LIST</h3>
+            <div class="list" is="to_do_list"> </div>
+        </section>
+        <!-- End To do list-->
+
+
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
